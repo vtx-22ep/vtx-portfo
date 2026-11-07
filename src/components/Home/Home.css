@@ -71,7 +71,7 @@
 }
 
 .btn:hover a{
-    color: var(--surface);
+    color: var(--bg-color);
 }
 
 @media (max-width: 991px){

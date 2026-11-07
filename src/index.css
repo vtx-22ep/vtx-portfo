@@ -26,6 +26,15 @@ For Paragraph : Plus Jakarta Sans, sans-serif
   padding: 0;
 }
 
+::-webkit-scrollbar{
+  width: 3px;
+}
+
+::-webkit-scrollbar-thumb{
+  /* border-radius: 6px; */
+  background: var(--primary-color);
+}
+
 html{
   scroll-behavior: smooth;
 }
