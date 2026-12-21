@@ -41,6 +41,7 @@
     font-size: clamp(0.8rem, 1vw, 1rem);
     margin-bottom: 20px;
     font-weight: bold;
+    width: 60%;
 }
 
 .btn{
@@ -75,6 +76,9 @@
 }
 
 @media (max-width: 991px){
+    .bio{
+        width: 100%;
+    }
     .about{
         text-align: justify;
     }

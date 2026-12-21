@@ -35,7 +35,7 @@ const About = () => {
                         </div>
                     </div>
 
-                    <div className="custom-line"></div>
+                    {/* <div className="custom-line"></div>
 
                     <h2>My Journey</h2>
                     <div className="row">
@@ -96,7 +96,7 @@ const About = () => {
                                 </b>
                             </p>
                         </div>
-                    </div>
+                    </div> */}
 
                     <div className="custom-line"></div>
 

@@ -12,7 +12,7 @@ const Home = () => {
                 <h4>Hi 👋🏼! This is<span>,</span></h4>
                 <h1>Vignesh <span>Thilagaraj</span></h1>
                 <p className="bio">
-                    B.E CSE Student | On a Journey to Master Cybersecurity & Computer Networks | Linux Learner | Junior Web Developer
+                    B.E CSE Student | Member at DEF CON Group Coimbatore 91422 | On a Journey to Master Cybersecurity & Computer Networks | Linux Learner | Junior Web Developer
                 </p>
                 <p className="about">
                     Computer Science and Engineering student passionate about Computer Networks, cybersecurity, 
