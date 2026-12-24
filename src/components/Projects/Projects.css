@@ -36,56 +36,6 @@
     margin-bottom: 2rem;
 }
 
-.projects-controls {
-    display: flex;
-    gap: 0.75rem;
-}
-
-.projects-controls button {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 42px;
-    height: 42px;
-
-    color: var(--primary-text-dark);
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 50%;
-
-    cursor: pointer;
-    transition: background-color 0.2s ease;
-}
-
-.projects-controls button:hover:not(:disabled) {
-    background: var(--accent);
-}
-
-.projects-controls button:disabled {
-    opacity: 0.35;
-    cursor: not-allowed;
-}
-
-.projects-track {
-    display: flex;
-    gap: 1rem;
-
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
-    scrollbar-width: none;
-}
-
-.projects-track::-webkit-scrollbar {
-    display: none;
-}
-
-.projects-track > * {
-    flex: 0 0 calc((100% - 2rem) / 3);
-    min-width: 0;
-    scroll-snap-align: start;
-}
-
 /* Two cards on tablets */
 @media (max-width: 900px) {
     .projects-track > * {
