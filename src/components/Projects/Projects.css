@@ -35,17 +35,3 @@
     gap: 1rem;
     margin-bottom: 2rem;
 }
-
-/* Two cards on tablets */
-@media (max-width: 900px) {
-    .projects-track > * {
-        flex-basis: calc((100% - 1rem) / 2);
-    }
-}
-
-/* One card on mobile */
-@media (max-width: 560px) {
-    .projects-track > * {
-        flex-basis: 100%;
-    }
-}
