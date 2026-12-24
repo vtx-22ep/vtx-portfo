@@ -1,4 +1,6 @@
 import './About.css'
+import dcglogo from '../../assets/images/DCG/dcglogo2.jpeg'
+import memberCard from '../../assets/images/DCG/DCG91422-0044 Member Card.png'
 
 const About = () => {
     return(
@@ -151,6 +153,37 @@ const About = () => {
                             </p>
                         </div>
                     </div>
+
+                    <div className="custom-line"></div>
+
+                    <h2>Member of DCG91422</h2>
+                    <h3>DEF CON Group Coimbatore 91422</h3>
+                    <div className="row dcgrow">
+                        <div className="col1 dcgcol">
+                            <div className="dcglogo">
+                                <img src={dcglogo} alt="DCG Coimbatore" />
+                            </div>
+                            <div className="aboutdcg">
+                                <p>
+                                    Active member of Coimbatore's official DEF CON Group, a volunteer-run cybersecurity 
+                                    community dedicated to ethical hacking and security research. I regularly participate in 
+                                    hands-on workshops, Capture The Flag (CTF) challenges, and technical sessions to sharpen 
+                                    my defensive and offensive security skills while collaborating with fellow researchers.
+                                </p>
+                                <div className="dcgbtn">
+                                    <div className="btn">
+                                        <a href="https://www.dcg91422.org/" target="_blank">dcg91422.org</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="col2">
+                            <div className="memberCard">
+                                <img src={memberCard} alt="Member ID: DCG91422-0044" />
+                            </div>
+                        </div>
+                    </div>
+
                 </div>
             </div>
         </section>
